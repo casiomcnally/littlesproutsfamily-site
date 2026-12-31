@@ -475,10 +475,20 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--leaf); outline-
   .sleep-sheep { width: 17%; }
 }
 
-@media (max-width: 480px) {
-  .nav-links { gap: 0; flex-wrap: nowrap; }
-  .nav-links a { padding: 0 8px; font-size: 0.9rem; }
+@media (max-width: 560px) {
+  .nav-links { gap: 0; flex-wrap: nowrap; justify-content: space-between; }
+  .nav-links a { padding: 0 7px; font-size: 0.88rem; white-space: nowrap; }
   .nav-links .nav-cta { margin-left: 2px; padding: 0 12px; }
+  .preview-banner { font-size: 0.82rem; padding-left: 10px; padding-right: 10px; }
+}
+@media (max-width: 370px) {
+  .wrap { width: min(1160px, 100% - 24px); }
+  .nav-links a { padding: 0 5px; font-size: 0.84rem; }
+  .nav-links .nav-cta { padding: 0 10px; }
+}
+@media (max-width: 340px) {
+  .nav-links a { padding: 0 3px; font-size: 0.8rem; }
+  .nav-links .nav-cta { padding: 0 8px; }
 }
 @media (max-width: 420px) {
   .app-heading { align-items: flex-start; }
