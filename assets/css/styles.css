@@ -157,6 +157,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--leaf); outline-
 }
 .nav-links a {
   display: inline-flex;
+  min-width: 44px;
+  justify-content: center;
   align-items: center;
   min-height: 44px;
   padding: 0 14px;
